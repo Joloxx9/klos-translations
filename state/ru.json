@@ -18557,6 +18557,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "player.error.directUnavailable": {
+    "source": "b316e33b2a5a9180",
+    "value": "ec019ce6e356faad",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "player.error.incompatiblePlan": {
     "source": "18764e281814695c",
     "value": "1782645f7c057e23",
@@ -18746,6 +18752,12 @@
   "player.error.superseded": {
     "source": "42f087dd5294dae2",
     "value": "370d94eeb913dd89",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.error.switchToAutomatic": {
+    "source": "374c08c55968bda9",
+    "value": "4b85d5d71b865c2b",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -20738,6 +20750,24 @@
   "player.stats.channelCount": {
     "source": "dbc2c4654a9252f9",
     "value": "6e219751408d444e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.stats.connectionPathDirect": {
+    "source": "62d8dbdc15b481c0",
+    "value": "d37f225cdea4d21f",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.stats.connectionPathLocal": {
+    "source": "eb0f8da685ee71eb",
+    "value": "6bb303b8e5556f8d",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "player.stats.connectionPathRegular": {
+    "source": "813f141260344f9a",
+    "value": "7c0ef1469bceef81",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -27116,6 +27146,18 @@
   "settings.connection.budget": {
     "source": "938ba301ac0af885",
     "value": "b814b4414ddacb45",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.connection.directSpeed": {
+    "source": "d0c4a952847a6139",
+    "value": "26dc79b4ee7de799",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "settings.connection.directUnavailable": {
+    "source": "092c12b23964173b",
+    "value": "d79246fa02d143d9",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
