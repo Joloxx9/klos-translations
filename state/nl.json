@@ -121727,6 +121727,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.item.editMetadata.addCustomTag": {
+    "source": "636a9c609fe082a7",
+    "value": "b34e5e4b99d77453",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.item.editMetadata.addGenre": {
     "source": "26c2ba7b3d8a7358",
     "value": "3c25ed6438c0b667",
@@ -121772,6 +121778,18 @@
   "web.item.editMetadata.countries": {
     "source": "c90f82a9a12b6e5b",
     "value": "30255d80d70e8f11",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.editMetadata.customTags": {
+    "source": "801a14f007cd7a34",
+    "value": "c4482879b34cd98e",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.item.editMetadata.customTagsHint": {
+    "source": "a9ec36d08d03a4e0",
+    "value": "c2cee954f335ba50",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
@@ -127673,6 +127691,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.profiles.allowances.hiddenByTag": {
+    "source": "f0b86682d967579e",
+    "value": "33d4b492c8b98ab9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.profiles.allowances.noLibraryAccess": {
     "source": "d2c87d9ab7ae07d8",
     "value": "7019457f07d39625",
@@ -128189,6 +128213,24 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.profiles.excludedTags.hint": {
+    "source": "2cb86c5447296fe8",
+    "value": "015855f0a5dc0a87",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.profiles.excludedTags.required": {
+    "source": "7c2cf477c4e02cbb",
+    "value": "ab4aa10c2daa4ba5",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.profiles.excludedTags.title": {
+    "source": "11333638e9938eff",
+    "value": "4011d695c7373c07",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.profiles.helpers.access.advisoryAgeMax": {
     "source": "61b61581e4e609f3",
     "value": "edf871f0b0445257",
@@ -128210,6 +128252,12 @@
   "web.profiles.helpers.access.anyQuality": {
     "source": "e130ddb9cbaac770",
     "value": "8f31c91883851e09",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.profiles.helpers.access.hiddenTags": {
+    "source": "ccf9735357aca454",
+    "value": "c3a1649aa4d254e9",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
