@@ -1,4 +1,4 @@
 repository=Silo-Server/silo-server
 path=contracts/settings/v1/manifest.json
-commit=dc70f2a05148f08f3e4f8d71dc31173e4ffa612f
-revision=37
+commit=7aba8ed109dc7290b27adae76483897645ada06b
+revision=38
