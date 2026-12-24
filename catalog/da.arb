@@ -9802,6 +9802,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "Fuldført med fejl",
   "web.admin.common.taskStatus.failed": "mislykkedes",
   "web.admin.common.taskStatus.failedDetails": "Opgaven mislykkedes. Se detaljer i administratordiagnostikken.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "Stoppet efter at have nået den maksimale kørselstid på {limit}",
   "web.admin.common.taskStatus.queued": "i kø",
   "web.admin.common.taskStatus.running": "kører",
   "web.admin.common.taskStatus.skipReason.disabled": "Opslag af onlinemarkører er slået fra. Skift Markørkilde for at slå det til.",

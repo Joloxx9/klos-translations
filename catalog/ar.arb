@@ -9802,6 +9802,7 @@
   "web.admin.common.taskStatus.completedWithErrors": "مكتملة مع أخطاء",
   "web.admin.common.taskStatus.failed": "فاشلة",
   "web.admin.common.taskStatus.failedDetails": "فشلت المهمة. راجع تشخيصات المسؤول للاطلاع على التفاصيل.",
+  "web.admin.common.taskStatus.maxRuntimeReached": "أُوقفت بعد بلوغ الحد الأقصى لمدة التشغيل: {limit}",
   "web.admin.common.taskStatus.queued": "في قائمة الانتظار",
   "web.admin.common.taskStatus.running": "قيد التشغيل",
   "web.admin.common.taskStatus.skipReason.disabled": "البحث عن العلامات عبر الإنترنت معطّل. غيّر «مصدر العلامات» لتفعيله.",
