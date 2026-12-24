@@ -115290,14 +115290,14 @@
       "web"
     ]
   },
-  "web.admin.settings.ai.chatgptConnection.welcomeDescription": "Eligible text AI requests in Silo use your ChatGPT plan. You can manage Silo’s access and usage limits in ChatGPT settings.",
+  "web.admin.settings.ai.chatgptConnection.welcomeDescription": "To use your plan for eligible text AI requests, select ChatGPT plan as the Text model provider, choose a model, and save. You can manage Silo’s access and usage limits in ChatGPT settings.",
   "@web.admin.settings.ai.chatgptConnection.welcomeDescription": {
-    "description": "Web admin, AI Services page, ChatGPT plan setup: body of the dialog after the first account connects.",
+    "description": "Web admin, AI Services page, ChatGPT plan setup: body of the dialog after the first account connects. The account can connect while another provider is still saved for the Text model, so this must not say that Silo already uses the plan. \"ChatGPT plan\" and \"Text model\" name choices on the page.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.admin.settings.ai.chatgptConnection.welcomeTitle": "You’re using your ChatGPT plan",
+  "web.admin.settings.ai.chatgptConnection.welcomeTitle": "Your ChatGPT plan is connected",
   "@web.admin.settings.ai.chatgptConnection.welcomeTitle": {
     "description": "Web admin, AI Services page, ChatGPT plan setup: title of the dialog after the first account connects.",
     "x-platforms": [
@@ -116120,6 +116120,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.settings.ai.text.chatgptAccount": "Connect or manage your ChatGPT account under Providers.",
+  "@web.admin.settings.ai.text.chatgptAccount": {
+    "description": "Web admin, AI Services page: note in the Text model panel when the ChatGPT plan is chosen, whether or not an account is connected. The plan's sign-in, reconnect, disconnect and account switching are in the ChatGPT plan row of the Providers section above it.",
     "x-platforms": [
       "web"
     ]
