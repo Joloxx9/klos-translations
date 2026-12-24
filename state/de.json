@@ -74552,6 +74552,12 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.admin.markers.history.actionReset": {
+    "source": "83bab1184c493d52",
+    "value": "508867136095c7de",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.admin.markers.history.actionSet": {
     "source": "a3903f49c9746c79",
     "value": "f2faad48595a241c",
@@ -114894,6 +114900,18 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.common.toast.markers.reset": {
+    "source": "0d4b99288a9d5ae8",
+    "value": "20c3c180940ceed9",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.common.toast.markers.resetFailed": {
+    "source": "f042f51563740107",
+    "value": "b18856a5539f43fb",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.common.toast.markers.saveFailed": {
     "source": "abf4202109763612",
     "value": "97733f57a3954f37",
@@ -125868,6 +125886,24 @@
     "by": "opus",
     "model": "claude-opus-5-5"
   },
+  "web.markers.dialog.useAutomatic": {
+    "source": "16b06664f5d8c8ae",
+    "value": "4bb12e63f78410b3",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.markers.dialog.useAutomaticDescription": {
+    "source": "7e55d6327d6e4861",
+    "value": "effe7b5e14301742",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.markers.dialog.useAutomaticTitle": {
+    "source": "75180ee8683a65a8",
+    "value": "5b9ed77aaa7861aa",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
   "web.markers.editTitle": {
     "source": "fd0da29e64b08113",
     "value": "436adf224db28731",
@@ -125895,6 +125931,12 @@
   "web.markers.history.none": {
     "source": "bf65772566cb34bd",
     "value": "db028eeb570f2485",
+    "by": "opus",
+    "model": "claude-opus-5-5"
+  },
+  "web.markers.history.reset": {
+    "source": "ceac5cb1fa5c522c",
+    "value": "c6367bf65052985a",
     "by": "opus",
     "model": "claude-opus-5-5"
   },
