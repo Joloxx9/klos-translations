@@ -8447,6 +8447,89 @@
       "android"
     ]
   },
+  "detail.book.editionWithoutFile": "This edition has no file to play.",
+  "@detail.book.editionWithoutFile": {
+    "description": "Apple: note on the page of a book, shown for a selected recording whose file is missing. Play is off.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "detail.book.noAudiobookBody": "{title} has no audiobook to play here.",
+  "@detail.book.noAudiobookBody": {
+    "description": "Apple: text under the heading \"No Audiobook\" on the page of a book without one. {title}: the book's title.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "detail.book.noAudiobookTitle": "No Audiobook",
+  "@detail.book.noAudiobookTitle": {
+    "description": "Apple: heading of the page of a book that has no audiobook, reached through a link. The Apple apps play audiobooks and read no ebooks.",
+    "x-platforms": [
+      "apple"
+    ]
+  },
+  "detail.books.bothFormats": "Audiobook and ebook",
+  "@detail.books.bothFormats": {
+    "description": "Android phone, card of a book: what the two icons for its formats mean, for screen readers.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.editionGone": "This edition is no longer available.",
+  "@detail.books.editionGone": {
+    "description": "Android phone and TV: message when someone plays, reads, downloads or marks an edition of a book that has been removed since the page was opened.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.listen": "Listen",
+  "@detail.books.listen": {
+    "description": "Android phone, page of a book: button that plays the book's audiobook, beside the main button for its ebook.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.listenLeft": "Listen · {time} left",
+  "@detail.books.listenLeft": {
+    "description": "Android phone, page of a book: button that plays the book's audiobook where the person left off, beside the main button for its ebook. {time}: the listening time left, such as 5h 28m.",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.percentRead": "{percent}% read",
+  "@detail.books.percentRead": {
+    "description": "Android phone: how much of an ebook is read, on a book's card and beside an edition on the book's page. {percent}: a whole number from 1 to 99.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "detail.books.readAt": "Read · {percent}%",
+  "@detail.books.readAt": {
+    "description": "Android phone, page of a book: button that opens the book's ebook where the person left off. {percent}: how much of it is read, a whole number from 1 to 99.",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    },
+    "x-platforms": [
+      "android"
+    ]
+  },
   "detail.cancelDownload.body": "The partially downloaded data will be discarded.",
   "@detail.cancelDownload.body": {
     "description": "Android phone: message of the dialog that confirms cancelling a download in progress.",
@@ -11235,6 +11318,13 @@
     "description": "Android TV: type label at the start of the metadata line under an audiobook's title, followed by its publisher and narrators. Apple iOS: small label above an audiobook's title on its page.",
     "x-platforms": [
       "apple",
+      "android"
+    ]
+  },
+  "detail.type.ebook": "Ebook",
+  "@detail.type.ebook": {
+    "description": "Android phone: what the icon for a book's format means, for screen readers, and the name of an ebook edition whose publisher is unknown.",
+    "x-platforms": [
       "android"
     ]
   },
@@ -19560,7 +19650,7 @@
       "android"
     ]
   },
-  "home.addRow.subContinueWatching": "Pick up movies, shows, or audiobooks",
+  "home.addRow.subContinueWatching": "Pick up movies, shows, or books",
   "@home.addRow.subContinueWatching": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
@@ -19648,7 +19738,7 @@
       "android"
     ]
   },
-  "home.addRow.subNextInSeries": "The next audiobook in series you’ve finished",
+  "home.addRow.subNextInSeries": "The next book in series you’ve finished",
   "@home.addRow.subNextInSeries": {
     "description": "Recipe subtitle in Add Row.",
     "x-platforms": [
@@ -20510,6 +20600,10 @@
   "@home.recipe.continueListeningDefault.description": {
     "description": "One-line description of the Continue Listening preset in the Add row gallery (shared key `home.recipe.continueListeningDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
   },
+  "home.recipe.continueReadingDefault.description": "Pick up ebooks where you left off.",
+  "@home.recipe.continueReadingDefault.description": {
+    "description": "One-line description of the Continue Reading preset in the Add row gallery (shared key `home.recipe.continueReadingDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
+  },
   "home.recipe.continueWatchingDefault.description": "Pick up movies and episodes where you left off.",
   "@home.recipe.continueWatchingDefault.description": {
     "description": "One-line description of the Continue Watching preset in the Add row gallery (shared key `home.recipe.continueWatchingDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
@@ -20694,7 +20788,7 @@
   "@home.recipe.mwWeek.name": {
     "description": "Name of the Most Watched This Week preset in the Add row gallery (shared key `home.recipe.mwWeek.name`, sent as display_name_key). Shown wherever clients list home row presets, and as the default title of a row made from it."
   },
-  "home.recipe.nextInSeriesDefault.description": "The next audiobook in series you've finished.",
+  "home.recipe.nextInSeriesDefault.description": "The next book in series you've finished.",
   "@home.recipe.nextInSeriesDefault.description": {
     "description": "One-line description of the Next in Series preset in the Add row gallery (shared key `home.recipe.nextInSeriesDefault.description`, sent as description_short_key). Shown under or beside the preset's name."
   },
@@ -20990,6 +21084,10 @@
   "@home.section.recentlyAddedAudiobooks": {
     "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyAddedAudiobooks` from section title_key). Shown as a row heading on every client."
   },
+  "home.section.recentlyAddedBooks": "Recently Added Books",
+  "@home.section.recentlyAddedBooks": {
+    "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyAddedBooks` from section title_key): the newest books, whatever formats they have. Shown as a row heading on every client."
+  },
   "home.section.recentlyAddedEbooks": "Recently Added Ebooks",
   "@home.section.recentlyAddedEbooks": {
     "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyAddedEbooks` from section title_key). Shown as a row heading on every client."
@@ -21022,6 +21120,10 @@
   "home.section.recentlyReleasedAudiobooks": "Recently Released Audiobooks",
   "@home.section.recentlyReleasedAudiobooks": {
     "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyReleasedAudiobooks` from section title_key). Shown as a row heading on every client."
+  },
+  "home.section.recentlyReleasedBooks": "Recently Released Books",
+  "@home.section.recentlyReleasedBooks": {
+    "description": "Title of a home or library page row the server created (shared title key `home.section.recentlyReleasedBooks` from section title_key): books by release date, whatever formats they have. Shown as a row heading on every client."
   },
   "home.section.recentlyReleasedEbooks": "Recently Released Ebooks",
   "@home.section.recentlyReleasedEbooks": {
@@ -22150,6 +22252,13 @@
       "android"
     ]
   },
+  "library.kind.ebooks": "Ebooks",
+  "@library.kind.ebooks": {
+    "description": "Android phone: narrows a library that holds audiobooks and ebooks to its ebooks, beside All and Audiobooks; also the heading over the ebooks in the list of a book's editions.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "library.kind.mixed": "Movies & Series",
   "@library.kind.mixed": {
     "description": "Apple iOS: kind of the selected library when it holds both movies and series, in small type under its name in the library selector at the top of the Libraries tab.",
@@ -22542,6 +22651,13 @@
     "description": "Apple tvOS: subtitle under the library name on the Browse grid when the # entry of the A-Z jump rail is chosen.",
     "x-platforms": [
       "apple"
+    ]
+  },
+  "library.switcher.books": "Books",
+  "@library.switcher.books": {
+    "description": "Android phone: heading over the libraries that hold both audiobooks and ebooks in the menu the Libraries dock's library button opens. Shown only when the menu lists more than one group (Watch, Listen, Books, Read).",
+    "x-platforms": [
+      "android"
     ]
   },
   "library.switcher.listen": "Listen",
@@ -39973,7 +40089,7 @@
       "android"
     ]
   },
-  "settings.experimental.showAudiobooksSubtitle": "Show audiobook libraries in Libraries and Search",
+  "settings.experimental.showAudiobooksSubtitle": "Show audiobooks in Libraries and Search",
   "@settings.experimental.showAudiobooksSubtitle": {
     "description": "Apple Settings overview (iPhone, iPad): description of the Show Audiobooks switch, read by VoiceOver as its hint. Libraries and Search are names of app sections.",
     "x-platforms": [
@@ -40041,7 +40157,7 @@
       "apple"
     ]
   },
-  "settings.general.audiobooksSubtitle": "Show audiobook libraries in navigation.",
+  "settings.general.audiobooksSubtitle": "Show audiobooks in navigation.",
   "@settings.general.audiobooksSubtitle": {
     "description": "Short caption under the Audiobooks toggle.",
     "x-platforms": [
@@ -40318,7 +40434,7 @@
       "apple"
     ]
   },
-  "settings.general.topMenuFooterTv": "Adds an Audiobooks tab when an audiobook library is available.",
+  "settings.general.topMenuFooterTv": "Adds an Audiobooks tab when audiobooks are available.",
   "@settings.general.topMenuFooterTv": {
     "description": "Apple TV Settings > General > Top Menu: explanation under the Show Audiobooks switch. Audiobooks is the tab's name.",
     "x-platforms": [
@@ -45054,7 +45170,7 @@
       "android"
     ]
   },
-  "settings.topMenu.footer": "Adds an Audiobooks tab to the top menu when your server has an audiobook library. Hidden by default.",
+  "settings.topMenu.footer": "Adds an Audiobooks tab to the top menu when your server has audiobooks. Hidden by default.",
   "@settings.topMenu.footer": {
     "description": "Android TV Settings > General > Top Menu: help text under the Show Audiobooks switch.",
     "x-platforms": [
@@ -45412,7 +45528,7 @@
       "android"
     ]
   },
-  "settingsManifest.nav.show_audiobooks.description": "Show audiobook libraries in navigation.",
+  "settingsManifest.nav.show_audiobooks.description": "Show audiobooks in navigation.",
   "@settingsManifest.nav.show_audiobooks.description": {
     "description": "Help text under the nav.show_audiobooks setting. From the server's settings manifest.",
     "x-platforms": [
@@ -46769,6 +46885,16 @@
   "settingsManifest.search.media_scope.option.audiobook": "Audiobooks",
   "@settingsManifest.search.media_scope.option.audiobook": {
     "description": "Choice \"audiobook\" for the search.media_scope setting. From the server's settings manifest.",
+    "x-platforms": [
+      "web",
+      "apple",
+      "android",
+      "roku"
+    ]
+  },
+  "settingsManifest.search.media_scope.option.book": "Books",
+  "@settingsManifest.search.media_scope.option.book": {
+    "description": "Choice \"book\" for the search.media_scope setting. From the server's settings manifest.",
     "x-platforms": [
       "web",
       "apple",
@@ -81060,6 +81186,13 @@
       "web"
     ]
   },
+  "web.admin.common.libraryEditor.errors.booksTypeNotEmpty": "This library has files, so it can't be changed to or from Books. Create a new library instead.",
+  "@web.admin.common.libraryEditor.errors.booksTypeNotEmpty": {
+    "description": "Web admin, library editor dialog and setup wizard: error under the type buttons, and next to the save button, when the server refused to change a library to or from the Books type because it holds files. Books is the library type.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.common.libraryEditor.errors.nameRequired": "Give this library a name.",
   "@web.admin.common.libraryEditor.errors.nameRequired": {
     "description": "Web admin, library editor dialog: error when the library is saved without a name.",
@@ -81098,6 +81231,69 @@
   "web.admin.common.libraryEditor.form.saving": "Saving...",
   "@web.admin.common.libraryEditor.form.saving": {
     "description": "Web admin, setup wizard's library form: save button while the library is being saved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.audiobooks": "Audiobooks",
+  "@web.admin.common.libraryEditor.formats.audiobooks": {
+    "description": "Web admin, library editor dialog and setup wizard: choice under Formats for a books library that holds audiobooks only.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.audiobooksHelp": "Scans audiobooks only. Ebook files are skipped.",
+  "@web.admin.common.libraryEditor.formats.audiobooksHelp": {
+    "description": "Web admin, library editor dialog and setup wizard: explanation under Formats while Audiobooks is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.both": "Both",
+  "@web.admin.common.libraryEditor.formats.both": {
+    "description": "Web admin, library editor dialog and setup wizard: choice under Formats for a books library that holds both audiobooks and ebooks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.bothHelp": "Scans audiobooks and ebooks. PDFs in an audiobook folder count as extras, not ebooks.",
+  "@web.admin.common.libraryEditor.formats.bothHelp": {
+    "description": "Web admin, library editor dialog and setup wizard: explanation under Formats while Both is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.ebooks": "Ebooks",
+  "@web.admin.common.libraryEditor.formats.ebooks": {
+    "description": "Web admin, library editor dialog and setup wizard: choice under Formats for a books library that holds ebooks only.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.ebooksHelp": "Scans ebooks only. Audiobook files are skipped.",
+  "@web.admin.common.libraryEditor.formats.ebooksHelp": {
+    "description": "Web admin, library editor dialog and setup wizard: explanation under Formats while Ebooks is chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.switchedOff": "Turning a format off hides its editions and stops scanning them. Nothing is deleted. Turn it back on to restore them with everyone's progress.",
+  "@web.admin.common.libraryEditor.formats.switchedOff": {
+    "description": "Web admin, library editor dialog and setup wizard: warning under Formats when the admin switches off a format that the saved library holds. An edition is one audiobook recording or one ebook edition of a book.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.formats.title": "Formats",
+  "@web.admin.common.libraryEditor.formats.title": {
+    "description": "Web admin, library editor dialog and setup wizard: label above the choice of which book formats a books library holds: Both, Audiobooks or Ebooks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.common.libraryEditor.general.booksTypeWarning": "Only an empty library can be changed to or from Books. If this library already has files, create a new one instead.",
+  "@web.admin.common.libraryEditor.general.booksTypeWarning": {
+    "description": "Web admin, library editor dialog and setup wizard: warning under the type buttons when an existing library is changed to or from the Books type, before saving. Books is the library type.",
     "x-platforms": [
       "web"
     ]
@@ -148131,6 +148327,13 @@
       "web"
     ]
   },
+  "web.audiobooks.hero.alsoReading": "Also reading",
+  "@web.audiobooks.hero.alsoReading": {
+    "description": "Web: heading of the panel beside the Now reading panel on a Books library's home tab, listing the other ebooks the profile is partway through.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.audiobooks.hero.ariaLabel": "Now listening",
   "@web.audiobooks.hero.ariaLabel": {
     "description": "Web: accessible label of the resume deck at the top of an audiobook library's home, showing the most recent in-progress book.",
@@ -148190,6 +148393,13 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.audiobooks.hero.nowReading": "Now reading",
+  "@web.audiobooks.hero.nowReading": {
+    "description": "Web: screen-reader name of the large panel at the top of a Books library's home tab that shows the ebook the profile read last.",
     "x-platforms": [
       "web"
     ]
@@ -151669,6 +151879,13 @@
   "web.catalog.mediaType.audiobooks": "Audiobooks",
   "@web.catalog.mediaType.audiobooks": {
     "description": "Web: choice in a media-type filter menu or search-scope chip that shows only audiobooks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.catalog.mediaType.books": "Books",
+  "@web.catalog.mediaType.books": {
+    "description": "Web: media type choice for audiobooks and ebooks together, in search and on catalog pages.",
     "x-platforms": [
       "web"
     ]
@@ -158158,6 +158375,13 @@
       "web"
     ]
   },
+  "web.collections.rules.mediaBooks": "Books",
+  "@web.collections.rules.mediaBooks": {
+    "description": "Web, smart collection rules: media type choice for audiobooks and ebooks together.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.collections.rules.mediaEbooks": "Ebooks",
   "@web.collections.rules.mediaEbooks": {
     "description": "Web smart collection rules editors: media scope choice.",
@@ -161062,6 +161286,13 @@
       "web"
     ]
   },
+  "web.common.libraryType.books": "Books",
+  "@web.common.libraryType.books": {
+    "description": "Web: name of the books library type, which holds audiobooks, ebooks or both. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.common.libraryType.ebooks": "Ebooks",
   "@web.common.libraryType.ebooks": {
     "description": "Web: name of the ebooks library type. Shown as a library's type badge in Settings → Libraries, which every profile can open, and on the type picker and library lists in web admin.",
@@ -163615,6 +163846,25 @@
       "web"
     ]
   },
+  "web.detail.books.editionActions": "More actions for {edition}",
+  "@web.detail.books.editionActions": {
+    "description": "Web, page of a book: screen-reader name of the button that opens the menu of an edition. {edition} is its name: a narrator or a publisher.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.editions": "Editions",
+  "@web.detail.books.editions": {
+    "description": "Web, page of a book: heading of the list of its audiobooks and ebooks.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.books.inSeries": "In {series}",
   "@web.detail.books.inSeries": {
     "description": "Web: heading of the row of other books in the same series on an audiobook or ebook page. {series}: the series name.",
@@ -163634,6 +163884,283 @@
       "web"
     ]
   },
+  "web.detail.books.link.allEditions": "{count, plural, one {# edition} other {All # editions}}",
+  "@web.detail.books.link.allEditions": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: choice to link every edition of the picked book, beside a choice for each single one. {count} is how many it has, always 2 or more. Every plural form must say that all are meant, also the form that a language uses for 21 or 31.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "web.detail.books.link.chosen": "This book now uses “{edition}” for its metadata and cover.",
+  "@web.detail.books.link.chosen": {
+    "description": "Web, page of a book, for curators: message after an edition was chosen to describe the book. {edition} is its name: a narrator or a publisher.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.confirm": "Link Book",
+  "@web.detail.books.link.confirm": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: button that links the picked book.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.confirmAnyway": "Link Anyway",
+  "@web.detail.books.link.confirmAnyway": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: button that links although somebody recorded that the two are different books.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.describeBook": "Use for Book Metadata and Cover",
+  "@web.detail.books.link.describeBook": {
+    "description": "Web, page of a book, for curators: action in the menu of an edition: the book takes its text and cover from this edition.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.description": "Link a separate book so its editions appear under this book. Files and each edition's progress do not change. Favorites and ratings become shared by the one book.",
+  "@web.detail.books.link.description": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: explanation under the title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.linked": "Linked “{title}” to this book.",
+  "@web.detail.books.link.linked": {
+    "description": "Web, page of a book, for curators: message after another book was linked. {title} is its title.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.moveOut": "Move to Its Own Book",
+  "@web.detail.books.link.moveOut": {
+    "description": "Web, page of a book, for curators: action in the menu of an edition: it stops being an edition of this book.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.moved": "Moved “{title}” to its own book.",
+  "@web.detail.books.link.moved": {
+    "description": "Web, page of a book, for curators: message after an edition without a known narrator or publisher was moved out of the book. {title} is the title of the edition that was moved.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.movedNarrated": "Moved “{title} read by {narrator}” to its own book.",
+  "@web.detail.books.link.movedNarrated": {
+    "description": "Web, page of a book, for curators: message after an audiobook was moved out of the book. {title} is the title of the audiobook, {narrator} the name of the person who reads it.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "narrator": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.movedPublished": "Moved “{title}” ({publisher}) to its own book.",
+  "@web.detail.books.link.movedPublished": {
+    "description": "Web, page of a book, for curators: message after an ebook was moved out of the book. {title} is the title of the ebook, {publisher} the name of its publisher.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "publisher": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.link.nothingFound": "No other books found.",
+  "@web.detail.books.link.nothingFound": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: shown when the search finds no book besides the one on the page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.busy": "This book is being updated right now. Try again in a moment.",
+  "@web.detail.books.link.refused.busy": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: another change is running.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.changedSince": "An edition has changed since then, so this can no longer be undone.",
+  "@web.detail.books.link.refused.changedSince": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: Undo came too late.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.gone": "This book or edition is no longer available.",
+  "@web.detail.books.link.refused.gone": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: it was deleted or got another ID.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.libraries": "You need access to all libraries that hold these editions.",
+  "@web.detail.books.link.refused.libraries": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the curator may edit only some of the libraries.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.noAnswer": "The server didn't respond, so the book may not have changed. Check your connection and try again.",
+  "@web.detail.books.link.refused.noAnswer": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: no answer came.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.notABook": "Only another book, audiobook, or ebook can be linked.",
+  "@web.detail.books.link.refused.notABook": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the picked item is something else.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.notInLibrary": "This edition is no longer in a library, so it can't be linked.",
+  "@web.detail.books.link.refused.notInLibrary": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: its files are gone.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.onlyEdition": "This is the book's only edition.",
+  "@web.detail.books.link.refused.onlyEdition": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: it cannot be moved out.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.outdated": "This book's editions changed since you opened it. Check them and try again.",
+  "@web.detail.books.link.refused.outdated": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: somebody else or a scan changed them.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.separated": "These were previously separated as different books. Link them anyway to override this.",
+  "@web.detail.books.link.refused.separated": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: a curator moved an edition of one of them out before.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.separatedChoose": "These were previously separated as different books. Choose an edition to link it anyway.",
+  "@web.detail.books.link.refused.separatedChoose": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: a curator moved an edition of one of them out before, and the picked book has several editions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.sqliteUserStore": "This server can't separate favorites and ratings after linking two books. Move the edition to its own book instead.",
+  "@web.detail.books.link.refused.sqliteUserStore": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: Undo is not possible on a server that keeps user data in SQLite files.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.refused.undoGone": "This change was already undone, or it is too old to undo.",
+  "@web.detail.books.link.refused.undoGone": {
+    "description": "Web, page of a book, for curators: why a change of the book's editions was refused, in a message or in the dialog Link Edition: the server no longer offers Undo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.results": "Books found",
+  "@web.detail.books.link.results": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: screen-reader name of the list of results, of which one can be picked.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.search": "Search for a book to link",
+  "@web.detail.books.link.search": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: name of the search field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.searching": "Searching…",
+  "@web.detail.books.link.searching": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: shown while the search runs.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.title": "Link Edition",
+  "@web.detail.books.link.title": {
+    "description": "Web, page of a book, for curators: menu action that opens the dialog to link another book, and title of that dialog.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.undo": "Undo",
+  "@web.detail.books.link.undo": {
+    "description": "Web, page of a book, for curators: button in the message after editions were linked, moved or chosen.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.undone": "The change was undone.",
+  "@web.detail.books.link.undone": {
+    "description": "Web, page of a book, for curators: message after Undo.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.link.which": "What to link from “{title}”",
+  "@web.detail.books.link.which": {
+    "description": "Web, dialog Link Edition on the page of a book, for curators: label above the choice between every edition of the picked book and one of them. {title} is its title.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.listenLeft": "Listen · {left}",
+  "@web.detail.books.listenLeft": {
+    "description": "Web, page of a book: button that plays the book's audiobook where the person left off, beside the main button for its ebook. {left} is what is left, such as “6 hr 2 min left”.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "left": {
+        "type": "String"
+      }
+    }
+  },
   "web.detail.books.narratedBy": "<label>Narrated by</label> <name>{narrator}</name>",
   "@web.detail.books.narratedBy": {
     "description": "Web: narrator credit under an audiobook's title. <label> wraps the dimmed words; <name> wraps the narrator, which can be a menu to switch to another narration. {narrator}: the narrator names, comma-separated.",
@@ -163646,12 +164173,65 @@
       }
     }
   },
+  "web.detail.books.pages": "Pages",
+  "@web.detail.books.pages": {
+    "description": "Web, page of a book: label above the number of pages of an ebook.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.publisherYear": "{publisher}, {year}",
+  "@web.detail.books.publisherYear": {
+    "description": "Web, page of a book: publisher and year of an audiobook, in the line under its name. {publisher} is the publisher's name, {year} the year it came out.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "publisher": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "web.detail.books.read": "Read",
   "@web.detail.books.read": {
     "description": "Web: main button on an ebook's detail page; opens the reader at the start.",
     "x-platforms": [
       "web"
     ]
+  },
+  "web.detail.books.readAt": "Read · {percent}%",
+  "@web.detail.books.readAt": {
+    "description": "Web, page of a book: button that opens the book's ebook where the person left off, beside the main button for its audiobook. {percent} is how much of it is read.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "web.detail.books.selected": "Selected",
+  "@web.detail.books.selected": {
+    "description": "Web, page of a book: badge of the edition that the page describes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.books.switchEdition": "Switch to this edition: {edition}",
+  "@web.detail.books.switchEdition": {
+    "description": "Web, page of a book: screen-reader name of the button that selects an edition. {edition} is its name and what else its row says.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "edition": {
+        "type": "String"
+      }
+    }
   },
   "web.detail.books.youMightAlsoLike": "You might also like",
   "@web.detail.books.youMightAlsoLike": {
@@ -164176,7 +164756,7 @@
   },
   "web.detail.ebook.noFiles": "No ebook files found.",
   "@web.detail.ebook.noFiles": {
-    "description": "Web: empty state of the Files section on an ebook's detail page.",
+    "description": "Web: explanation in the Files section at the end of a book's page, when the selected ebook has no file.",
     "x-platforms": [
       "web"
     ]
@@ -166137,7 +166717,7 @@
   },
   "web.detail.sections.files": "Files",
   "@web.detail.sections.files": {
-    "description": "Web: heading of the section listing an ebook's files on its detail page.",
+    "description": "Web: heading of the section listing the files of the selected audiobook or ebook, at the end of a book's page.",
     "x-platforms": [
       "web"
     ]
@@ -167656,6 +168236,13 @@
       "web"
     ]
   },
+  "web.home.addRow.params.mediaBooks": "Books",
+  "@web.home.addRow.params.mediaBooks": {
+    "description": "Web, Add row: media type choice for audiobooks and ebooks together.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.addRow.params.mediaEverything": "Everything",
   "@web.home.addRow.params.mediaEverything": {
     "description": "Web: Add/Edit row dialog, 'Media type' menu option for every type of media.",
@@ -168168,6 +168755,13 @@
   "web.home.addRow.rules.scopeAudiobook": "audiobooks",
   "@web.home.addRow.rules.scopeAudiobook": {
     "description": "Web: rule builder (Home row or Smart collection), 'Kind of titles' menu option for audiobooks. Lower case: it reads inside the sentence 'Show [audiobooks] from …'.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.addRow.rules.scopeBook": "books",
+  "@web.home.addRow.rules.scopeBook": {
+    "description": "Web, Home row rules: media type inside the sentence “Show books from …”, for audiobooks and ebooks together. Lower case.",
     "x-platforms": [
       "web"
     ]
@@ -169837,7 +170431,7 @@
       "web"
     ]
   },
-  "web.home.rows.describe.cwReading": "Books each viewer is partway through",
+  "web.home.rows.describe.cwReading": "Ebooks each viewer is partway through",
   "@web.home.rows.describe.cwReading": {
     "description": "Web: Admin Home rows page, row list: description of a Continue reading row (ebooks). Each viewer sees their own titles in it.",
     "x-platforms": [
@@ -169990,9 +170584,9 @@
       }
     }
   },
-  "web.home.rows.describe.nextInSeries": "The next audiobook in each series a viewer finished",
+  "web.home.rows.describe.nextInSeries": "The next book in each series a viewer finished",
   "@web.home.rows.describe.nextInSeries": {
-    "description": "Web: Admin Home rows page, row list: description of a Next in series row (audiobooks). Each viewer sees their own titles in it.",
+    "description": "Web: Admin Home rows page, row list: description of a Next in series row (books). Each viewer sees their own titles in it.",
     "x-platforms": [
       "web"
     ]
@@ -170018,7 +170612,7 @@
       "web"
     ]
   },
-  "web.home.rows.describe.ownCwReading": "Books you're partway through",
+  "web.home.rows.describe.ownCwReading": "Ebooks you're partway through",
   "@web.home.rows.describe.ownCwReading": {
     "description": "Web: Settings > Home Screen, row list: description of a Continue reading row (ebooks), speaking to the viewer.",
     "x-platforms": [
@@ -170039,9 +170633,9 @@
       "web"
     ]
   },
-  "web.home.rows.describe.ownNextInSeries": "The next audiobook in each series you finished",
+  "web.home.rows.describe.ownNextInSeries": "The next book in each series you finished",
   "@web.home.rows.describe.ownNextInSeries": {
-    "description": "Web: Settings > Home Screen, row list: description of a Next in series row (audiobooks), speaking to the viewer.",
+    "description": "Web: Settings > Home Screen, row list: description of a Next in series row (books), speaking to the viewer.",
     "x-platforms": [
       "web"
     ]
@@ -170126,7 +170720,7 @@
       }
     }
   },
-  "web.home.rows.describe.recentlyAddedLibrary": "{scope, select, movie {Newest movies in this library} series {Newest shows in this library} episode {Newest episodes in this library} audiobook {Newest audiobooks in this library} ebook {Newest books in this library} manga {Newest manga in this library} video {Newest movies and shows in this library} other {Newest additions to this library}}",
+  "web.home.rows.describe.recentlyAddedLibrary": "{scope, select, movie {Newest movies in this library} series {Newest shows in this library} episode {Newest episodes in this library} audiobook {Newest audiobooks in this library} ebook {Newest ebooks in this library} book {Newest books in this library} manga {Newest manga in this library} video {Newest movies and shows in this library} other {Newest additions to this library}}",
   "@web.home.rows.describe.recentlyAddedLibrary": {
     "description": "Web: Home rows editor on a library page: description of a Recently added row. {scope}: the kind of titles the row is limited to (movie, series, episode, audiobook, ebook, manga, video = movies and shows), or other when it isn't limited.",
     "x-platforms": [
@@ -170185,7 +170779,7 @@
       "web"
     ]
   },
-  "web.home.rows.describe.rulesAll": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {books} manga {manga} video {movies and shows} other {titles}}",
+  "web.home.rows.describe.rulesAll": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {ebooks} book {books} manga {manga} video {movies and shows} other {titles}}",
   "@web.home.rows.describe.rulesAll": {
     "description": "Web: Home rows editor, row list: description of a smart row with no rules, newest added first. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles).",
     "x-platforms": [
@@ -170197,7 +170791,7 @@
       }
     }
   },
-  "web.home.rows.describe.rulesAllSorted": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {books} manga {manga} video {movies and shows} other {titles}}, {order, select, rating {highest rated first} released {newest released first} plays {most played first} other {A to Z}}",
+  "web.home.rows.describe.rulesAllSorted": "All {scope, select, movie {movies} series {shows} episode {episodes} audiobook {audiobooks} ebook {ebooks} book {books} manga {manga} video {movies and shows} other {titles}}, {order, select, rating {highest rated first} released {newest released first} plays {most played first} other {A to Z}}",
   "@web.home.rows.describe.rulesAllSorted": {
     "description": "Web: Home rows editor, row list: description of a smart row with no rules, in a set order. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles). {order}: rating (highest rated first), released (newest released first), plays (most played first), or other (A to Z).",
     "x-platforms": [
@@ -170212,7 +170806,7 @@
       }
     }
   },
-  "web.home.rows.describe.rulesChosenOrder": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Books} manga {Manga} video {Movies and shows} other {Titles}} in a chosen order",
+  "web.home.rows.describe.rulesChosenOrder": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Ebooks} book {Books} manga {Manga} video {Movies and shows} other {Titles}} in a chosen order",
   "@web.home.rows.describe.rulesChosenOrder": {
     "description": "Web: Home rows editor, row list: description of a smart row with no rules and a custom order. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles).",
     "x-platforms": [
@@ -170224,7 +170818,7 @@
       }
     }
   },
-  "web.home.rows.describe.rulesMatching": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Books} manga {Manga} video {Movies and shows} other {Titles}} matching {count, plural, one {# rule} other {# rules}}",
+  "web.home.rows.describe.rulesMatching": "{scope, select, movie {Movies} series {Shows} episode {Episodes} audiobook {Audiobooks} ebook {Ebooks} book {Books} manga {Manga} video {Movies and shows} other {Titles}} matching {count, plural, one {# rule} other {# rules}}",
   "@web.home.rows.describe.rulesMatching": {
     "description": "Web: Home rows editor, row list: description of a smart row that has rules. {scope}: the kind of titles: movie, series, episode, audiobook, ebook, manga, video (movies and shows), or other (any titles). {count}: how many rules.",
     "x-platforms": [
@@ -170845,7 +171439,7 @@
       "web"
     ]
   },
-  "web.home.rows.kindSentences.nextInSeries": "Audiobooks (beta): the next book in each series a viewer finished.",
+  "web.home.rows.kindSentences.nextInSeries": "Books (beta): the next book in each series a viewer finished.",
   "@web.home.rows.kindSentences.nextInSeries": {
     "description": "Web: Add row dialog: one sentence on the picker card for the “Next in series” kind of row, saying what the row shows.",
     "x-platforms": [
@@ -172026,6 +172620,13 @@
       "web"
     ]
   },
+  "web.home.rows.sections.books": "Books",
+  "@web.home.rows.sections.books": {
+    "description": "Web, Home rows: badge of a row that holds only books, in either format.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.home.rows.sections.delete": "Delete {section}",
   "@web.home.rows.sections.delete": {
     "description": "Web: screen-reader label of a section's delete button in the section list. {section}: the section's name.",
@@ -172599,6 +173200,13 @@
   "web.home.rows.variants.options.quietSunday": "Quiet Sunday",
   "@web.home.rows.variants.options.quietSunday": {
     "description": "Web: Add/Edit row dialog and row picker chips: a Mood picks row's mood.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.home.rows.variants.options.readingHint": "Ebooks",
+  "@web.home.rows.variants.options.readingHint": {
+    "description": "Web, Add row: what the choice Reading of a Continue row shows.",
     "x-platforms": [
       "web"
     ]
@@ -174115,6 +174723,13 @@
   "web.item.card.addedJustNow": "Added just now",
   "@web.item.card.addedJustNow": {
     "description": "Web: line under a media card sorted by date added, for an item added less than a minute ago.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.item.card.bothFormats": "Audiobook and ebook",
+  "@web.item.card.bothFormats": {
+    "description": "Web, card of a book: what the two icons for its formats mean, for screen readers.",
     "x-platforms": [
       "web"
     ]
@@ -177073,9 +177688,9 @@
       "web"
     ]
   },
-  "web.library.browse.axisLabel": "Browse audiobooks by",
+  "web.library.browse.axisLabel": "Browse books by",
   "@web.library.browse.axisLabel": {
-    "description": "Web: screen-reader name of the switch on an audiobook library page (Books, Series, Authors, Narrators).",
+    "description": "Web: screen-reader name of the switch on the page of a Books library (Books, Series, Authors, Narrators).",
     "x-platforms": [
       "web"
     ]
@@ -177160,6 +177775,13 @@
         "type": "String"
       }
     }
+  },
+  "web.library.browse.formatLabel": "Filter by format",
+  "@web.library.browse.formatLabel": {
+    "description": "Web, page of a Books library: accessible name of the filter All, Audiobooks, Ebooks.",
+    "x-platforms": [
+      "web"
+    ]
   },
   "web.library.browse.lettersRefreshFailed": "Couldn't refresh the letter bar, so a jump may land a little off.",
   "@web.library.browse.lettersRefreshFailed": {
@@ -185090,14 +185712,14 @@
       "web"
     ]
   },
-  "web.reader.error.unsupportedFormat": "Unsupported book format",
+  "web.reader.error.unsupportedFormat": "Unsupported ebook format",
   "@web.reader.error.unsupportedFormat": {
     "description": "Error shown in the ebook reader when the file is not in a format the reader can open.",
     "x-platforms": [
       "web"
     ]
   },
-  "web.reader.error.unsupportedOrCorrupted": "Unsupported or corrupted book file",
+  "web.reader.error.unsupportedOrCorrupted": "Unsupported or corrupted ebook file",
   "@web.reader.error.unsupportedOrCorrupted": {
     "description": "Error shown in the ebook reader when the book file is not a valid archive.",
     "x-platforms": [
@@ -188353,6 +188975,13 @@
   "web.search.typeAudiobook": "Audiobook",
   "@web.search.typeAudiobook": {
     "description": "Web: kind shown under an audiobook's title in the search dialog's results.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.search.typeBook": "Book",
+  "@web.search.typeBook": {
+    "description": "Web: kind of a catalog item: a book, whatever formats it has.",
     "x-platforms": [
       "web"
     ]
